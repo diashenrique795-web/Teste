@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Attack on Titan — Eren • Atualizações TZR</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:#14100a;color:#f3e5c3;
+ display:flex;min-height:100vh;align-items:center;justify-content:center}
+main{max-width:640px;padding:32px 22px;text-align:center}
+h1{letter-spacing:.08em;margin:.2em 0} .sub{color:#f2d98c;letter-spacing:.25em}
+.card{background:#241a0e;border:2px solid #c9a227;border-radius:14px;padding:22px;margin:22px 0}
+a.btn{display:inline-block;background:#7a1d14;color:#fff8e1;text-decoration:none;
+ font-weight:bold;padding:16px 34px;border:2px solid #c9a227;border-radius:10px;font-size:20px}
+small{color:#cbbd97} #notes{white-space:pre-line;text-align:left}
+</style></head><body><main>
+<div style="font-size:44px">⚔️</div>
+<h1>ATTACK ON TITAN</h1><div class="sub">EREN • CORDAS • TITÃ DE ATAQUE</div>
+<div class="card">
+ <div id="ver">Carregando versão…</div>
+ <p id="notes"></p>
+ <p><a class="btn" id="dl" href="#">⬇ BAIXAR O JOGO</a></p>
+ <small>Celular e TV Android. Instalando por cima, moedas e progresso ficam.</small>
+</div>
+<small>Dentro do jogo, quando sair atualização nova, aparece o botão
+ATUALIZAR no menu: ele baixa e instala sem sair do jogo.</small>
+</main>
+<script>
+fetch('update.json?t='+Date.now()).then(r=>r.json()).then(j=>{
+ document.getElementById('ver').innerHTML=
+  '<b>Versão atual: v'+j.versionName+'</b> • '+(j.size/1048576).toFixed(0)+' MB';
+ document.getElementById('notes').textContent=j.notes||'';
+ document.getElementById('dl').href=j.apkUrl;
+}).catch(()=>{document.getElementById('ver').textContent='Erro ao carregar a versão.'});
+</script></body></html>
