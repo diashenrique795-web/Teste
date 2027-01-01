@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "6.8",
-  "notes": "Modo TV seguro: abre na TV sem fechar no carregando (texturas leves, resolução adaptada)",
+  "versionCode": 42,
+  "versionName": "6.9",
+  "notes": "TV: tela preta corrigida (overscan pintava preto sobre o jogo), EGL robusto, shader leve",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
-  "size": 110006871,
-  "sha256": "e387e1c604ab05fa4f814f122b925c3468eb925cf6be1d8d2ba1bccdf4d4310c"
+  "size": 110010967,
+  "sha256": "125f2c196f9b9ebfb9a10755b7b1501a96ddd41675581d466e3748da4df2be7f"
 }
