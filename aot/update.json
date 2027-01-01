@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "6.2",
-  "notes": "Mandíbula de quatro, controle Bluetooth, TV Android, câmera na corda, spawn na praça, hitbox menor, assistência de soco e atualização dentro do jogo.",
+  "versionCode": 36,
+  "versionName": "6.3",
+  "notes": "Mouse e teclado (mobilador de uma mao): WASD move, mouse camera/zoom, clique espadas, direito cordas, Shift correr, Espaco pular, E/F/Q/R/Tab, 1-4 troca aliado. Botoes de toque somem usando controle/teclado/mouse.",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
   "size": 110002775,
-  "sha256": "1714b26e85e051ce89c1978fcb0d1e9f2ecd2882bb0d065da0e61e8c9ad90d19"
+  "sha256": "6d3be19fcc06c99ae82fd1dd9f5edb64fae27d658a758897f690edd012f8be05"
 }
