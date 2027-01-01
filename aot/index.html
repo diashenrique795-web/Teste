@@ -24,7 +24,7 @@ small{color:#cbbd97} #notes{white-space:pre-line;text-align:left}
 ATUALIZAR no menu: ele baixa e instala sem sair do jogo.</small>
 </main>
 <script>
-fetch('update.json?t='+Date.now()).then(r=>r.json()).then(j=>{
+fetch('https://raw.githubusercontent.com/diashenrique795-web/Teste/main/aot/update.json?t='+Date.now()).then(r=>r.json()).then(j=>{
  document.getElementById('ver').innerHTML=
   '<b>Versão atual: v'+j.versionName+'</b> • '+(j.size/1048576).toFixed(0)+' MB';
  document.getElementById('notes').textContent=j.notes||'';
