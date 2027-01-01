@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "6.6",
-  "notes": "Atualização não deixa APK acumulado: arquivo temporário único, apagado depois de instalar",
+  "versionCode": 40,
+  "versionName": "6.7",
+  "notes": "Câmera 1ª pessoa corrigida: cabeça escondida e câmera seguindo o osso da cabeça (balanço andando/correndo/cordas/Titã), suave sem tremer",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
-  "size": 110002775,
-  "sha256": "66769a6a150a787fe7794d499aa3de429a364b81365c8ebc326047a3815802f4"
+  "size": 110006871,
+  "sha256": "84edd64e100403a625186ecf16da3ebfc88db3ff08cf627563d1df0aeb8244ea"
 }
