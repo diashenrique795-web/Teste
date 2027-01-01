@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "6.9",
-  "notes": "TV: tela preta corrigida (overscan pintava preto sobre o jogo), EGL robusto, shader leve",
+  "versionCode": 43,
+  "versionName": "7.0",
+  "notes": "Instalador da TV corrigido: PackageInstaller oficial, arquivo fica até instalar",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
   "size": 110010967,
-  "sha256": "125f2c196f9b9ebfb9a10755b7b1501a96ddd41675581d466e3748da4df2be7f"
+  "sha256": "03d1f661b1f737365e9686945a45782aadb9e59f3670e159d58428e8f70ee42d"
 }
