@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "6.5",
-  "notes": "Mira só pontinho branco + câmera em primeira pessoa (CÂM / C / V / clique do analógico)",
+  "versionCode": 39,
+  "versionName": "6.6",
+  "notes": "Atualização não deixa APK acumulado: arquivo temporário único, apagado depois de instalar",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
   "size": 110002775,
-  "sha256": "b5fac84f7f5a74e350b77484ae9c59d7e243aa791599934c2aec61ebcd8250aa"
+  "sha256": "66769a6a150a787fe7794d499aa3de429a364b81365c8ebc326047a3815802f4"
 }
