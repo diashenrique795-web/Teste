@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "7.0",
-  "notes": "Instalador da TV corrigido: PackageInstaller oficial, arquivo fica até instalar",
+  "versionCode": 44,
+  "versionName": "7.1",
+  "notes": "Chão sólido sem buracos, corpo dos Titãs por osso (flecha cravada acompanha), corda da Sasha de verdade, Titãs atacam bem mais, soco do Eren Titã um pouco mais lento",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
-  "size": 110010967,
-  "sha256": "03d1f661b1f737365e9686945a45782aadb9e59f3670e159d58428e8f70ee42d"
+  "size": 110015063,
+  "sha256": "b7f8a2fd76fe8c099e599c782c983d6cce904089ed7dec4bd4c7c93c3b1de86a"
 }
