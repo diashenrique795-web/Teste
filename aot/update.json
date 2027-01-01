@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "7.1",
-  "notes": "Chão sólido sem buracos, corpo dos Titãs por osso (flecha cravada acompanha), corda da Sasha de verdade, Titãs atacam bem mais, soco do Eren Titã um pouco mais lento",
+  "versionCode": 45,
+  "versionName": "7.2",
+  "notes": "Cutscenes cinematograficas refeitas: animacoes de atuacao por beat (falar, ajoelhar, assustar, ajudar, levantar, chamar, olhar pra muralha), camera anime com drift e FOV de cinema",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
-  "size": 110015063,
-  "sha256": "b7f8a2fd76fe8c099e599c782c983d6cce904089ed7dec4bd4c7c93c3b1de86a"
+  "size": 111039063,
+  "sha256": "b6fea89d9082a350e79f458700e4c47a119e623ae53094a929cbe4470ee77028"
 }
