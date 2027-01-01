@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "7.3",
-  "notes": "Cutscenes com animações Mixamo: assustado, ajoelhando, levantando, apontando, discutindo, correndo cansado, caindo, ajudando a levantar",
+  "versionCode": 47,
+  "versionName": "7.4",
+  "notes": "QTE do Blindado reanimado: cameras cinematograficas novas e animacoes Mixamo em cada beat (SOCAR/SEGURAR/RUGIR/MORDER A NUCA)",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
-  "size": 112120407,
-  "sha256": "69e99693a9b4e3bd0e7d5f1680058f03e2c8fc71b23869e22b66a020ad185d54"
+  "size": 112222807,
+  "sha256": "18fdd300718ba598a4255b94f5079769a800eb0ca91f489a592f16559aec60f8"
 }
