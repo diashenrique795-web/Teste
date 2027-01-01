@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "7.2",
-  "notes": "Cutscenes cinematograficas refeitas: animacoes de atuacao por beat (falar, ajoelhar, assustar, ajudar, levantar, chamar, olhar pra muralha), camera anime com drift e FOV de cinema",
+  "versionCode": 46,
+  "versionName": "7.3",
+  "notes": "Cutscenes com animações Mixamo: assustado, ajoelhando, levantando, apontando, discutindo, correndo cansado, caindo, ajudando a levantar",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
-  "size": 111039063,
-  "sha256": "b6fea89d9082a350e79f458700e4c47a119e623ae53094a929cbe4470ee77028"
+  "size": 112120407,
+  "sha256": "69e99693a9b4e3bd0e7d5f1680058f03e2c8fc71b23869e22b66a020ad185d54"
 }
