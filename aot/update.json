@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "7.5",
-  "notes": "v7.5 skins adultas: Mikasa/Armin 30mil, Eren Liberio 40mil, Eren cabelo solto 80mil, Ackerman 25s, Armin Colossal, furia vira Eren Colossal",
+  "versionCode": 49,
+  "versionName": "7.6",
+  "notes": "v7.6: estradas de pedra nao piscam mais em movimento (z-fighting corrigido)",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1kf7hRrczw4zDp_o9X_QvORhe0t6W0Ipg&export=download&confirm=t",
   "size": 200451565,
-  "sha256": "27057610f0eb79b55694015d7c18178255b6abfbd7eab63e604fddb3fe025b27"
+  "sha256": "208a0d3447f798932561f5e295a32b650040609d384680301e6f3d3de1a584e2"
 }
